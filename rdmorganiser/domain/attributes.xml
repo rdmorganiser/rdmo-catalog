@@ -634,8 +634,71 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>creator</key>
 		<path>project/dataset/creator</path>
-		<dc:comment/>
+		<dc:comment>Creators are the main researchers involved in producing the data. Corresponds to Creator in DataCite.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>affiliation</key>
+		<path>project/dataset/creator/affiliation</path>
+		<dc:comment>The affiliation of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to affiliation (of a Creator) in DataCite.</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>identifier</key>
+		<path>project/dataset/creator/affiliation/identifier</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier/ror">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>ror</key>
+		<path>project/dataset/creator/affiliation/identifier/ror</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/name">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>name</key>
+		<path>project/dataset/creator/affiliation/name</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/email">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>email</key>
+		<path>project/dataset/creator/email</path>
+		<dc:comment>The email of the creator of the dataset. Creators are the main researchers involved in producing the data.</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/family_name">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>family_name</key>
+		<path>project/dataset/creator/family_name</path>
+		<dc:comment>The family name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to familyName (of a Creator)  in DataCite.</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/given_name">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>given_name</key>
+		<path>project/dataset/creator/given_name</path>
+		<dc:comment>The given name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to givenName (of a Creator)  in DataCite.</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>identifier</key>
+		<path>project/dataset/creator/identifier</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier/orcid">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>orcid</key>
+		<path>project/dataset/creator/identifier/orcid</path>
+		<dc:comment>The ORCID-iD of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to nameIdentifier with nameIdentifierScheme=ORCID (of a Creator) in DataCite.</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
