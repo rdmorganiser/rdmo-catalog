@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdmo xmlns:dc="http://purl.org/dc/elements/1.1/" created="2026-12-10T12:37:14.304046+01:00" required="2.1.0" version="2.5.2">
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/coordination_organization">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>coordination_organization</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/coordination"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/po01"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/coordination">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>coordination</key>
+		<path>project/coordination</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/po01">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>po01</uri_path>
+		<dc:comment/>
+		<text lang="en">Organizational name</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Organisationsname</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/coordination_person">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>coordination_person</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/coordination"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/po00"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/coordination">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>coordination</key>
+		<path>project/coordination</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/po00">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>po00</uri_path>
+		<dc:comment/>
+		<text lang="en">Personal name</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Personenname</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/no_sensitive_data">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>no_sensitive_data</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/other/yesno"/>
+		<relation>neq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/Sensitive_data_OS_0"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/other/yesno">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>yesno</key>
+		<path>project/dataset/sensitive_data/other/yesno</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/other"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/other">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>other</key>
+		<path>project/dataset/sensitive_data/other</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>sensitive_data</key>
+		<path>project/dataset/sensitive_data</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>dataset</key>
+		<path>project/dataset</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/Sensitive_data_OS_0">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>Sensitive_data_OS_0</uri_path>
+		<dc:comment/>
+		<text lang="en">No sensitive data</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Keine sensiblen Daten</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/informed_consent_yes">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>informed_consent_yes</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/personal_data/consent"/>
+		<relation>gt</relation>
+		<target_text>0</target_text>
+		<target_option/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/personal_data/consent">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>consent</key>
+		<path>project/dataset/sensitive_data/personal_data/consent</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/personal_data"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/personal_data">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>personal_data</key>
+		<path>project/dataset/sensitive_data/personal_data</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>sensitive_data</key>
+		<path>project/dataset/sensitive_data</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>dataset</key>
+		<path>project/dataset</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/partner_person">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>partner_person</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/partner"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/po00"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/partner">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>partner</key>
+		<path>project/partner</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/po00">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>po00</uri_path>
+		<dc:comment/>
+		<text lang="en">Personal name</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Personenname</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/partner_organization">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>partner_organization</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/partner"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/po01"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/partner">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>partner</key>
+		<path>project/partner</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/po01">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>po01</uri_path>
+		<dc:comment/>
+		<text lang="en">Organizational name</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Organisationsname</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/url_reused_data_digital-no">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>url_reused_data_digital-no</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/origin"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/rdd02"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/origin">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>origin</key>
+		<path>project/dataset/origin</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>dataset</key>
+		<path>project/dataset</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/rdd02">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>rdd02</uri_path>
+		<dc:comment/>
+		<text lang="en">Yes, not digitally available data</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Ja, nicht digital verfügbare Daten</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+	<condition dc:uri="https://rdmo.nfdi4health.de/terms/conditions/url_reused_data_digital-yes">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>url_reused_data_digital-yes</uri_path>
+		<dc:comment/>
+		<source dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/origin"/>
+		<relation>eq</relation>
+		<target_text/>
+		<target_option dc:uri="https://rdmo.nfdi4health.de/terms/options/rdd01"/>
+	</condition>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/origin">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>origin</key>
+		<path>project/dataset/origin</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>dataset</key>
+		<path>project/dataset</path>
+		<dc:comment/>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>project</key>
+		<path>project</path>
+		<dc:comment/>
+		<parent/>
+	</attribute>
+	<option dc:uri="https://rdmo.nfdi4health.de/terms/options/rdd01">
+		<uri_prefix>https://rdmo.nfdi4health.de/terms</uri_prefix>
+		<uri_path>rdd01</uri_path>
+		<dc:comment/>
+		<text lang="en">Yes, digitally available data</text>
+		<help lang="en"/>
+		<default_text lang="en"/>
+		<view_text lang="en"/>
+		<text lang="de">Ja, digital verfügbare Daten</text>
+		<help lang="de"/>
+		<default_text lang="de"/>
+		<view_text lang="de"/>
+		<additional_input/>
+	</option>
+</rdmo>
