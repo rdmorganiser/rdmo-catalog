@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rdmo xmlns:dc="http://purl.org/dc/elements/1.1/" created="2026-12-03T08:51:41.601509+01:00" required="2.1.0" version="2.5.2">
+<rdmo xmlns:dc="http://purl.org/dc/elements/1.1/" created="2026-12-11T11:59:01.711989+01:00" required="2.1.0" version="2.5.2">
 	<catalog dc:uri="https://rdmorganiser.github.io/terms/questions/lta">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta</uri_path>
-		<dc:comment>This catalogue for long-term availability was developed by TU Dortmund University (2026) to support researchers and data curators in the process of preparing and archiving datasets in a long-term availability system.</dc:comment>
+		<dc:comment>This catalogue for long-term availability was developed by TU Dortmund University (2026) to support researchers and data curators in the process of preparing and archiving a dataset in a long-term availability system.</dc:comment>
 		<order>0</order>
 		<title lang="en">Long-term availability</title>
-		<help lang="en">Catalogue for long-term availability (LTA) of datasets and the ingestion into an LTA system.</help>
+		<help lang="en">Catalogue for long-term availability (LTA) of a dataset and the ingestion into an LTA system.</help>
 		<title lang="de">Langzeitverfügbarkeit</title>
-		<help lang="de">Katalog für Fragen rund um die Langzeitverfügbarkeit (LZV) von Datensätzen und die Einlieferung in ein LZV-System.</help>
+		<help lang="de">Katalog für Fragen rund um die Langzeitverfügbarkeit (LZV) eines Datensatzes und die Einlieferung in ein LZV-System.</help>
 		<sections>
 			<section dc:uri="https://rdmorganiser.github.io/terms/questions/lta/main" order="1"/>
 		</sections>
@@ -22,19 +22,19 @@
 		<title lang="de">Langzeitverfügbarkeit</title>
 		<short_title lang="de"/>
 		<pages>
-			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/general/project" order="0"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/project" order="0"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset" order="1"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/structure_size" order="2"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/formats" order="3"/>
-			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_lta" order="4"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_system" order="4"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication" order="5"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/metadata_documentation" order="6"/>
 			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data" order="7"/>
 		</pages>
 	</section>
-	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/general/project">
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/project">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/general/project</uri_path>
+		<uri_path>lta/project</uri_path>
 		<dc:comment/>
 		<attribute/>
 		<is_collection>False</is_collection>
@@ -57,7 +57,8 @@
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/contact_person">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/contact_person</uri_path>
-		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/responsible_person_name Question and help text don't match perfectly, hence we rephrased</dc:comment>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/responsible_person_name 
+Question and help text don't match perfectly, hence we rephrased</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/responsible_person/name"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
@@ -103,8 +104,8 @@ Wenn möglich, sollten neben einzelnen Personen auch eine Institution, Arbeitsgr
 		<questions>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset_description" order="1"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/reasons" order="3"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/preservation" order="4"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/end_data_creation" order="6"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/properties" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/data_collection_end" order="6"/>
 		</questions>
 		<conditions/>
 	</page>
@@ -167,7 +168,7 @@ Falls mehrere unterschiedliche Datentypen enthalten sind, nennen Sie bitte die w
 		<uri_path>lta/reasons</uri_path>
 		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/purpose
 Answer options don't match perfectly, hence we rephrased</dc:comment>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_purpose"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/purpose"/>
 		<is_collection>True</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en"/>
@@ -188,15 +189,15 @@ Answer options don't match perfectly, hence we rephrased</dc:comment>
 		<unit/>
 		<width/>
 		<optionsets>
-			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta_reasons"/>
+			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta/reasons"/>
 		</optionsets>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/preservation">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/properties">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/preservation</uri_path>
+		<uri_path>lta/properties</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_preservation"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/properties"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Describe the essential propertiesof the data/digital objects that must be preserved in order for them to be understood and used in the long term.
@@ -243,10 +244,10 @@ Ein konkretes Beispiel könnte die Archivierung von PDF-Dokumenten darstellen, b
 		<optionsets/>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/end_data_creation">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/data_collection_end">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/end_data_creation</uri_path>
-		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/archive/technical-classification/data-dates/data_collection_end
+		<uri_path>lta/data_collection_end</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-dates/data_collection_end
 Expanded question and changed to text field</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_collection_end"/>
 		<is_collection>False</is_collection>
@@ -317,7 +318,7 @@ Rephrased help text and removed answer option</dc:comment>
 		<text lang="en">What is the size of the dataset?</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">Geben Sie die (ungefähre) Größe des Datensatzes an, zB.
+		<help lang="de">Geben Sie die (ungefähre) Größe des Datensatzes an, zB. 
 &lt;ul&gt;
 &lt;li&gt;weniger als 1 GB&lt;/li&gt;
 &lt;li&gt;zwischen 1 GB und 100 GB&lt;/li&gt;
@@ -356,11 +357,11 @@ Rephrased help text and removed answer option</dc:comment>
 		<verbose_name lang="de"/>
 		<questionsets/>
 		<questions>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/archive/technical-classification/data-formats/format" order="0"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_yes_no" order="1"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_formats" order="2"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_process" order="3"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_original" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-formats/format" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_yes_no" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_formats" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_process" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_original" order="5"/>
 		</questions>
 		<conditions/>
 	</page>
@@ -368,7 +369,7 @@ Rephrased help text and removed answer option</dc:comment>
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/migration_yes_no</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_yes_no"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_yes_no"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Format migration refers to the conversion of files to a different file format, for example, to improve long-term availability or reusability. In some cases, format migration is advisable to ensure better long-term availability. &lt;a href=&quot;https://www.lzv.nrw/dateiformate&quot;&gt;https://www.lzv.nrw/dateiformate&lt;/a&gt; provides, for example, a good overview of file formats recommended for long-term preservation (in German)</help>
@@ -395,7 +396,7 @@ Rephrased help text and removed answer option</dc:comment>
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/migration_formats</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_formats"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_formats"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Please address all format migrations and describe them in as much detail as possible. If possible, also describe which data or files are affected by the migration.</help>
@@ -417,14 +418,14 @@ Rephrased help text and removed answer option</dc:comment>
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_migration_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
 		</conditions>
 	</question>
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_process">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/migration_process</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_process"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_process"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Describe how the migration is performed, for example:
@@ -464,14 +465,14 @@ Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_migration_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
 		</conditions>
 	</question>
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_original">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/migration_original</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_original"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_original"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">It is a good idea to archive the original files as well, especially in case of data loss during the migration.</help>
@@ -493,12 +494,12 @@ Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_migration_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
 		</conditions>
 	</question>
-	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_lta">
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_system">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/storage_and_lta</uri_path>
+		<uri_path>lta/storage_and_system</uri_path>
 		<dc:comment/>
 		<attribute/>
 		<is_collection>False</is_collection>
@@ -512,20 +513,20 @@ Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf
 		<verbose_name lang="de"/>
 		<questionsets/>
 		<questions>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/lta_system" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/system" order="0"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/origin_system" order="1"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_when" order="2"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/time_archiving" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_date" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/duration" order="3"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/license" order="4"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/access_authentication" order="5"/>
 		</questions>
 		<conditions/>
 	</page>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/lta_system">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/system">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/lta_system</uri_path>
+		<uri_path>lta/system</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_system"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/system"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Specify the long-term availability system, if it has already been determined.</help>
@@ -552,7 +553,7 @@ Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/origin_system</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_origin"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/origin"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Name the system in which the data is stored and explain how the data can be accessed for ingestion.</help>
@@ -575,9 +576,9 @@ Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf
 		<optionsets/>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_when">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_date">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/archiving_when</uri_path>
+		<uri_path>lta/archiving_date</uri_path>
 		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/data_archiving_date
 Rephrased question and help text</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/data_archiving_date"/>
@@ -603,9 +604,9 @@ Rephrased question and help text</dc:comment>
 		<optionsets/>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/time_archiving">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/duration">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/time_archiving</uri_path>
+		<uri_path>lta/duration</uri_path>
 		<dc:comment>Question from RDMO catalogue:  https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/duration
 Rephrased help text</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/duration"/>
@@ -635,7 +636,7 @@ Rephrased help text</dc:comment>
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/license</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_license"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/license"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">The license governs how your data may be reused in the future, so choosing the right license is an important step. In particular, selecting a license is important for long-term archiving if the data is not being published. If you have questions about licenses, please contact the Research Data Service.</help>
@@ -702,8 +703,8 @@ Rephrased help text</dc:comment>
 		<questionsets/>
 		<questions>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_yes_no" order="0"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_when" order="2"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_where" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_date" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_repository" order="3"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_license" order="5"/>
 		</questions>
 		<conditions/>
@@ -712,7 +713,7 @@ Rephrased help text</dc:comment>
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/publication_yes_no</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_publication_yes_no"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/publication_yes_no"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Typically, data is published in a data repository or data center. This may be an open-access data publication or a restricted publication in which data is available only upon request.</help>
@@ -735,9 +736,9 @@ Rephrased help text</dc:comment>
 		<optionsets/>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_when">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_date">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/publication_when</uri_path>
+		<uri_path>lta/publication_date</uri_path>
 		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/data_publication_date
 Slightly rephrased question and added help text</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_publication_date"/>
@@ -762,12 +763,12 @@ Slightly rephrased question and added help text</dc:comment>
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_publication_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
 		</conditions>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_where">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_repository">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/publication_where</uri_path>
+		<uri_path>lta/publication_repository</uri_path>
 		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/repository
 Rephrased help text</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/repository"/>
@@ -792,13 +793,14 @@ Rephrased help text</dc:comment>
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_publication_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
 		</conditions>
 	</question>
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_license">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/publication_license</uri_path>
-		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/archive/data-usage/data-sharing-and-re-use-publication/conditions Added condition and rephrased question slightly</dc:comment>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/conditions
+Added condition and rephrased question slightly</dc:comment>
 		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/conditions"/>
 		<is_collection>True</is_collection>
 		<is_optional>False</is_optional>
@@ -823,7 +825,7 @@ Rephrased help text</dc:comment>
 			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/dataset_license_types"/>
 		</optionsets>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_publication_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
 		</conditions>
 	</question>
 	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/metadata_documentation">
@@ -879,7 +881,7 @@ Removed answer options, don't match LTA</dc:comment>
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/documentation_reuse</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_documentation_reuse"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/documentation_reuse"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Describe what documentation is included with the dataset or should be created.
@@ -947,7 +949,7 @@ Eine Dokumentation in Form einer Textdatei, beispielsweise README.txt oder READM
 		<questionsets/>
 		<questions>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_yes_no" order="0"/>
-			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/parts_with_sensitive_data" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_parts" order="1"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/legal_basis" order="2"/>
 			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/consent_form_archiving" order="3"/>
 		</questions>
@@ -979,15 +981,15 @@ Rephrased help text and changed answer options</dc:comment>
 		<unit/>
 		<width/>
 		<optionsets>
-			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta_sensitive_data"/>
+			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta/sensitive_data"/>
 		</optionsets>
 		<conditions/>
 	</question>
-	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/parts_with_sensitive_data">
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_parts">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
-		<uri_path>lta/parts_with_sensitive_data</uri_path>
+		<uri_path>lta/personal_data_parts</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_parts_with_sensitive_data"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/personal_data_parts"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">If possible, specify which files or components contain personal data.
@@ -1027,14 +1029,14 @@ Beispiele:
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_personal_data_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
 		</conditions>
 	</question>
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/legal_basis">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/legal_basis</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_legal_basis"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/legal_basis"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">As a general rule, personal data must be deleted once the research objective has been achieved.
@@ -1052,7 +1054,7 @@ Check in advance whether long-term archiving—and, if applicable, subsequent us
 		<text lang="en">Please explain the legal basis on which personal data may be archived for the long term.</text>
 		<default_text lang="en"/>
 		<verbose_name lang="en"/>
-		<help lang="de">In der Regel müssen personenbezogene Daten nach Erreichen des Forschungsziels gelöscht werden.
+		<help lang="de">In der Regel müssen personenbezogene Daten nach Erreichen des Forschungsziels gelöscht werden. 
 
 Beschreiben Sie die Grundlage, auf der die langfristige Speicherung bzw. Archivierung der personenbezogenen Daten zulässig ist.
 Beispiele können sein:
@@ -1078,14 +1080,14 @@ Prüfen Sie vorab, ob die langfristige Archivierung - und gegebenenfalls Nachnut
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_personal_data_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
 		</conditions>
 	</question>
 	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/consent_form_archiving">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<uri_path>lta/consent_form_archiving</uri_path>
 		<dc:comment/>
-		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_consent_archiving"/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/consent_archiving"/>
 		<is_collection>False</is_collection>
 		<is_optional>False</is_optional>
 		<help lang="en">Indicate where the relevant documentation is stored and how it can be accessed if necessary.
@@ -1111,7 +1113,7 @@ Die Original-Einwilligungserklärungen müssen nicht zwingend zusammen mit den F
 		<width/>
 		<optionsets/>
 		<conditions>
-			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta_personal_data_yes"/>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
 		</conditions>
 	</question>
 </rdmo>

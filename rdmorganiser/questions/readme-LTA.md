@@ -16,32 +16,33 @@ We recommend installing the RDMO core first and afterwards, the LTA catalog [que
 
 In case you don't want to install the RDMO core (only in this case!) you can use the [full xml](/rdmorganiser/questions/questions-lta-fullexport.xml) which additionally contains all core elements.
 
-This catalogue introduces 14 new attributes, 2 optionsets, and 3 conditions to the RDMO domain/core (all uri's start with the prefix "lta_").  For all new attributes the parent attribute is https://rdmorganiser.github.io/terms/domain/project/dataset/preservation.
+This catalogue introduces 15 new attributes, 2 optionsets, and 3 conditions to the RDMO domain/core.  For all new attributes the parent attribute is https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta.
 
 ### New attributes:
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_purpose
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_preservation
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_yes_no
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_formats
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_process
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_migration_original
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_system
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_origin
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_license
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_publication_yes_no
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_documentation_reuse
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_parts_with_sensitive_data
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_legal_basis
-https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta_consent_archiving
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/ 
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/purpose
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/properties
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_yes_no
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_formats
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_process
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_original
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/system
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/origin
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/license
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/publication_yes_no
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/documentation_reuse
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/parts_with_sensitive_data
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/legal_basis
+https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/consent_archiving
 
 ### New Optionsets
-https://rdmorganiser.github.io/terms/options/lta_reasons
-https://rdmorganiser.github.io/terms/options/lta_sensitive_data
+https://rdmorganiser.github.io/terms/options/lta/reasons
+https://rdmorganiser.github.io/terms/options/lta/sensitive_data
 
 ### New Conditions
-https://rdmorganiser.github.io/terms/conditions/lta_migration_yes
-https://rdmorganiser.github.io/terms/conditions/lta_publication_yes
-https://rdmorganiser.github.io/terms/conditions/lta_personal_data_yes
+https://rdmorganiser.github.io/terms/conditions/lta/migration_yes
+https://rdmorganiser.github.io/terms/conditions/lta/publication_yes
+https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes
 
 
 # Feedback, discussion, future developtment
