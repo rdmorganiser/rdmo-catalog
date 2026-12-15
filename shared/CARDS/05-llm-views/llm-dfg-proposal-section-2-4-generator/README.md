@@ -1,6 +1,6 @@
 # LLM Generator: DFG-Antragsabschnitt 2.4
 
-Diese Ansichtsdatei (View) für den Research Data Management Organizer (RDMO) ermöglicht die KI-gestützte Erstellung eines Textentwurfs für den Abschnitt „2.4 Umgang mit Forschungsdaten" eines Forschungsantrags an die Deutsche Forschungsgemeinschaft (DFG).
+Diese Ansichtsdatei (View) für den Research Data Management Organiser (RDMO) ermöglicht die KI-gestützte Erstellung eines Textentwurfs für den Abschnitt „2.4 Umgang mit Forschungsdaten" eines Forschungsantrags an die Deutsche Forschungsgemeinschaft (DFG).
 
 **Wichtige Voraussetzung:** Die Ansicht funktioniert nur in einer RDMO-Instanz, in der das [RDMO-LLM-Plugin](https://github.com/rdmorganiser/rdmo-plugins-llm-views) installiert und konfiguriert ist. Zusätzlich ist eine Anbindung an einen kompatiblen LLM-Provider erforderlich (in der Regel über einen API-Schlüssel).
 

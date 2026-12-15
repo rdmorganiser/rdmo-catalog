@@ -1,6 +1,6 @@
 # LLM Generator: ERC-Datenmanagementplan
 
-Diese Ansichtsdatei (View) für den Research Data Management Organizer (RDMO) ermöglicht die KI-gestützte Erstellung eines Entwurfs für einen Forschungsdatenmanagementplan (DMP) für ein Projekt des European Research Council (ERC).
+Diese Ansichtsdatei (View) für den Research Data Management Organiser (RDMO) ermöglicht die KI-gestützte Erstellung eines Entwurfs für einen Forschungsdatenmanagementplan (DMP) für ein Projekt des European Research Council (ERC).
 
 **Wichtige Voraussetzung:** Die Ansicht funktioniert nur in einer RDMO-Instanz, in der das [RDMO-LLM-Plugin](https://github.com/rdmorganiser/rdmo-plugins-llm-views) installiert und konfiguriert ist. Zusätzlich ist eine Anbindung an einen kompatiblen LLM-Provider erforderlich (in der Regel über einen API-Schlüssel).
 

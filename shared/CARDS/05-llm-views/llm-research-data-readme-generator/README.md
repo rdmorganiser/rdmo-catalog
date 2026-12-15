@@ -1,6 +1,6 @@
 # LLM Generator: Forschungsdaten-README
 
-Diese Ansichtsdatei (View) für den Research Data Management Organizer (RDMO) ermöglicht die KI-gestützte Erstellung einer README-Datei für Forschungsdaten.
+Diese Ansichtsdatei (View) für den Research Data Management Organiser (RDMO) ermöglicht die KI-gestützte Erstellung einer README-Datei für Forschungsdaten.
 
 **Wichtige Voraussetzung:** Die Ansicht funktioniert nur in einer RDMO-Instanz, in der das [RDMO-LLM-Plugin](https://github.com/rdmorganiser/rdmo-plugins-llm-views) installiert und konfiguriert ist. Zusätzlich ist eine Anbindung an einen kompatiblen LLM-Provider erforderlich (in der Regel über einen API-Schlüssel).
 
