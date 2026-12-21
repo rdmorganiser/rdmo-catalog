@@ -634,77 +634,105 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>creator</key>
 		<path>project/dataset/creator</path>
-		<dc:comment>Creators are the main researchers involved in producing the data. Corresponds to Creator in DataCite.</dc:comment>
+		<dc:comment>Creators are the main researchers involved in producing the data. Corresponds to Creator in DataCite. Equivalent to rda:dmp/dataset/creator </dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>affiliation</key>
 		<path>project/dataset/creator/affiliation</path>
-		<dc:comment>The affiliation of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to affiliation (of a Creator) in DataCite.</dc:comment>
+		<dc:comment>The affiliation of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to affiliation (of a Creator) in DataCite. Equivalent to rda:dmp/dataset/creator/affiliation </dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/dataset/creator/affiliation/identifier</path>
-		<dc:comment/>
+		<dc:comment>Equivalent to rda:dmp/creator/affiliation/affiliation_id </dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier/ror">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>ror</key>
 		<path>project/dataset/creator/affiliation/identifier/ror</path>
-		<dc:comment/>
+		<dc:comment>Suggested TF field: dmp/creator/affiliation/affiliation_id/ror</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier/type">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>type</key>
+		<path>project/dataset/creator/affiliation/identifier/type</path>
+		<dc:comment>Equivalent to rda:dmp/creator/affiliation/affiliation_id/type</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier/value">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>value</key>
+		<path>project/dataset/creator/affiliation/identifier/value</path>
+		<dc:comment>Equivalent to rda:dmp/creator/affiliation/affiliation_id/identifier</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/dataset/creator/affiliation/name</path>
-		<dc:comment/>
+		<dc:comment>Equivalent to rda:dmp/creator/affiliation/name.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/affiliation"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/email">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>email</key>
 		<path>project/dataset/creator/email</path>
-		<dc:comment>The email of the creator of the dataset. Creators are the main researchers involved in producing the data.</dc:comment>
+		<dc:comment>The email of the creator of the dataset. Creators are the main researchers involved in producing the data. Equivalent to rda:dmp/dataset/creator/mbox.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/family_name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>family_name</key>
 		<path>project/dataset/creator/family_name</path>
-		<dc:comment>The family name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to familyName (of a Creator)  in DataCite.</dc:comment>
+		<dc:comment>The family name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to familyName (of a Creator)  in DataCite. Suggested TF field: dmp/dataset/creator/family_name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/given_name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>given_name</key>
 		<path>project/dataset/creator/given_name</path>
-		<dc:comment>The given name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to givenName (of a Creator)  in DataCite.</dc:comment>
+		<dc:comment>The given name of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to givenName (of a Creator)  in DataCite. Suggested TF field: dmp/dataset/creator/given_name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/dataset/creator/identifier</path>
-		<dc:comment/>
+		<dc:comment>Equivalent to rda:dmp/dataset/creator/creator_id </dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier/orcid">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>orcid</key>
 		<path>project/dataset/creator/identifier/orcid</path>
-		<dc:comment>The ORCID-iD of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to nameIdentifier with nameIdentifierScheme=ORCID (of a Creator) in DataCite.</dc:comment>
+		<dc:comment>The ORCID-iD of the creator of the dataset. Creators are the main researchers involved in producing the data. Corresponds to nameIdentifier with nameIdentifierScheme=ORCID (of a Creator) in DataCite. Suggested TF field: dmp/dataset/creator/creator_id/orcid </dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier/type">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>type</key>
+		<path>project/dataset/creator/identifier/type</path>
+		<dc:comment>Equivalent to rda:dmp/dataset/creator/creator_id/type<dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier/value">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>value</key>
+		<path>project/dataset/creator/identifier/value</path>
+		<dc:comment>Equivalent to rda:dmp/dataset/creator/creator_id/identifier</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/dataset/creator/name</path>
-		<dc:comment/>
+		<dc:comment>Equivalent to rda:dmp/dataset/creator/name </dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/creator"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/curation">
@@ -956,77 +984,105 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>owner</key>
 		<path>project/dataset/ipr/owner</path>
-		<dc:comment>The owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The owner of the intellectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>affiliation</key>
 		<path>project/dataset/ipr/owner/affiliation</path>
-		<dc:comment>The affiliaton of the owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The affiliaton of the owner of the intellectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder/affiliation</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/dataset/ipr/owner/affiliation/identifier</path>
-		<dc:comment/>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/affiliation/affiliation_id</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier/ror">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>ror</key>
 		<path>project/dataset/ipr/owner/affiliation/identifier/ror</path>
-		<dc:comment/>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/affiliation/affiliation_id/ror</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier/type">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>type</key>
+		<path>project/dataset/ipr/owner/affiliation/identifier/type</path>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/affiliation/affiliation_id/type</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier/value">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>value</key>
+		<path>project/dataset/ipr/owner/affiliation/identifier/value</path>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/affiliation/affiliation_id/identifier</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/dataset/ipr/owner/affiliation/name</path>
-		<dc:comment/>
+		<dc:comment>The affiliaton's name of the rights holder. Suggested TF field: rights/ipr/rightsholder/affiliation/name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/affiliation"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/email">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>email</key>
 		<path>project/dataset/ipr/owner/email</path>
-		<dc:comment>The email of the owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The email of the owner of the interlectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder/mbox</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/family_name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>family_name</key>
 		<path>project/dataset/ipr/owner/family_name</path>
-		<dc:comment>The family name of the owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The family name of the owner of the interlectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder/family_name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/given_name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>given_name</key>
 		<path>project/dataset/ipr/owner/given_name</path>
-		<dc:comment>The given name of the owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The given name of the owner of the intellectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder/given_name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/dataset/ipr/owner/identifier</path>
-		<dc:comment/>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/rightsholder_id</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier/orcid">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>orcid</key>
 		<path>project/dataset/ipr/owner/identifier/orcid</path>
-		<dc:comment>The ORCID-iD of the owner of the interlectual property rights to the dataset (the rights holder).</dc:comment>
+		<dc:comment>The ORCID-iD of the owner of the intellectual property rights to the dataset (the rights holder). Suggested TF field: rights/ipr/rightsholder/rightsholder_id/orcid</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier/type">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>type</key>
+		<path>project/dataset/ipr/owner/identifier/type</path>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/rightsholder_id/type</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier/value">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>value</key>
+		<path>project/dataset/ipr/owner/identifier/value</path>
+		<dc:comment>Suggested TF field: rights/ipr/rightsholder/rightsholder_id/identifier</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/dataset/ipr/owner/name</path>
-		<dc:comment/>
+		<dc:comment>The name of the rights holder. Suggested TF field: rights/ipr/rightsholder/name</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/owner"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/ipr/status">
