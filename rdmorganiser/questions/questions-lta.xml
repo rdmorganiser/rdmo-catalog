@@ -1,0 +1,1119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdmo xmlns:dc="http://purl.org/dc/elements/1.1/" created="2026-12-11T11:59:01.711989+01:00" required="2.1.0" version="2.5.2">
+	<catalog dc:uri="https://rdmorganiser.github.io/terms/questions/lta">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta</uri_path>
+		<dc:comment>This catalogue for long-term availability was developed by TU Dortmund University (2026) to support researchers and data curators in the process of preparing and archiving a dataset in a long-term availability system.</dc:comment>
+		<order>0</order>
+		<title lang="en">Long-term availability</title>
+		<help lang="en">Catalogue for long-term availability (LTA) of a dataset and the ingestion into an LTA system.</help>
+		<title lang="de">Langzeitverfügbarkeit</title>
+		<help lang="de">Katalog für Fragen rund um die Langzeitverfügbarkeit (LZV) eines Datensatzes und die Einlieferung in ein LZV-System.</help>
+		<sections>
+			<section dc:uri="https://rdmorganiser.github.io/terms/questions/lta/main" order="1"/>
+		</sections>
+	</catalog>
+	<section dc:uri="https://rdmorganiser.github.io/terms/questions/lta/main">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/main</uri_path>
+		<dc:comment/>
+		<title lang="en">Long-Term Availability</title>
+		<short_title lang="en"/>
+		<title lang="de">Langzeitverfügbarkeit</title>
+		<short_title lang="de"/>
+		<pages>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/project" order="0"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset" order="1"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/structure_size" order="2"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/formats" order="3"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_system" order="4"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication" order="5"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/metadata_documentation" order="6"/>
+			<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data" order="7"/>
+		</pages>
+	</section>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/project">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/project</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Project and Contact</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Projekt und Ansprechpartner</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/general/topic-research_question/keywords" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/general/topic-research_field/research_field" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/contact_person" order="2"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/contact_person">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/contact_person</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/responsible_person_name 
+Question and help text don't match perfectly, hence we rephrased</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/responsible_person/name"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">List the individuals or institutions which are responsible for the data. Also provide contact information, such as email addresses.
+
+If possible, in addition to individual names, please also specify an institution, workgroup, or position.</help>
+		<text lang="en">Who is responsible for the data and will serve as the point of contact in the long term?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie die für die Daten verantwortlichen Personen bzw. Institutionen an. Nennen Sie auch Kontaktmöglichkeiten, z.B. E-Mail-Adressen.
+
+Wenn möglich, sollten neben einzelnen Personen auch eine Institution, Arbeitsgruppe oder Funktion angegeben werden.</help>
+		<text lang="de">Wer ist für die Daten verantwortlich und langfristig Ansprechpartner?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/dataset</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Dataset</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Datensatz</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset_description" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/reasons" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/properties" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/data_collection_end" order="6"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/dataset_description">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/dataset_description</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/content-classification/data-dataset/description
+Help text don't match perfectly, hence we rephrased</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/description"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Briefly describe the type of data involved, for example:
+&lt;ul&gt;
+&lt;li&gt;quantitative online survey&lt;/li&gt;
+&lt;li&gt;qualitative interview study&lt;/li&gt;
+&lt;li&gt;measurement data&lt;/li&gt;
+&lt;li&gt;image, audio, or video data&lt;/li&gt;
+&lt;li&gt;3D modeling&lt;/li&gt;
+&lt;li&gt;software or source code&lt;/li&gt;
+&lt;li&gt;simulation data&lt;/li&gt;
+&lt;li&gt;analysis of scientific experiments&lt;/li&gt;
+&lt;li&gt;text data&lt;/li&gt;
+&lt;li&gt;databases&lt;/li&gt;
+&lt;/ul&gt;
+If the data includes several different types, please list the most important components.</help>
+		<text lang="en">What kind of data is archived? What type of dataset is it?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Beschreiben Sie kurz, um welche Art von Daten es sich handelt, z. B.:
+&lt;ul&gt;
+&lt;li&gt;Quantitative Online-Befragung&lt;/li&gt;
+&lt;li&gt;Qualitative Interview-Studie&lt;/li&gt;
+&lt;li&gt;Messdaten&lt;/li&gt;
+&lt;li&gt;Bild-, Audio- oder Videodaten&lt;/li&gt;
+&lt;li&gt;3D-Modellierung&lt;/li&gt;
+&lt;li&gt;Software bzw. Quellcode&lt;/li&gt;
+&lt;li&gt;Simulationsdaten&lt;/li&gt;
+&lt;li&gt;Auswertung von naturwissenschaftlichen Experimenten&lt;/li&gt;
+&lt;li&gt;Textdaten&lt;/li&gt;
+&lt;li&gt;Datenbanken&lt;/li&gt;
+&lt;/ul&gt;
+Falls mehrere unterschiedliche Datentypen enthalten sind, nennen Sie bitte die wichtigsten Bestandteile.</help>
+		<text lang="de">Welche Art von Daten wird archiviert? Um was für einen Datensatz handelt es sich?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/reasons">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/reasons</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/purpose
+Answer options don't match perfectly, hence we rephrased</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/purpose"/>
+		<is_collection>True</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en"/>
+		<text lang="en">What are the reasons for long-term storage?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de"/>
+		<text lang="de">Aus welchen Gründen müssen die Daten langfristig aufbewahrt werden?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>checkbox</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets>
+			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta/reasons"/>
+		</optionsets>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/properties">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/properties</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/properties"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Describe the essential propertiesof the data/digital objects that must be preserved in order for them to be understood and used in the long term.
+These may include, for example:
+&lt;ul&gt;
+&lt;li&gt;Content and meaning of the data&lt;/li&gt;
+&lt;li&gt;Data structure&lt;/li&gt;
+&lt;li&gt;Relationships between individual files or data objects&lt;/li&gt;
+&lt;li&gt;Variables and their meanings&lt;/li&gt;
+&lt;li&gt;Units and scales&lt;/li&gt;
+&lt;li&gt;Accuracy or measured values&lt;/li&gt;
+&lt;li&gt;Temporal or spatial information&lt;/li&gt;
+&lt;li&gt;Information about the creation and processing of the data&lt;/li&gt;
+&lt;/ul&gt;</help>
+		<text lang="en">What are the propoerties of the data that should be preserved during archiving?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Beschreiben Sie die essenziellen Merkmale der Daten/digitalen Objekte, die zwingend erhalten bleiben müssen, damit diese langfristig verstanden und genutzt werden können.
+Dies können beispielsweise sein:
+&lt;ul&gt;
+&lt;li&gt;Inhalt und Bedeutung der Daten&lt;/li&gt;
+&lt;li&gt;Datenstruktur&lt;/li&gt;
+&lt;li&gt;Beziehungen zwischen einzelnen Dateien oder Datenobjekten&lt;/li&gt;
+&lt;li&gt;Variablen und ihre Bedeutung&lt;/li&gt;
+&lt;li&gt;Einheiten und Skalen&lt;/li&gt;
+&lt;li&gt;Genauigkeit bzw. Messwerte&lt;/li&gt;
+&lt;li&gt;zeitliche oder räumliche Informationen&lt;/li&gt;
+&lt;li&gt;Informationen über die Entstehung und Verarbeitung der Daten&lt;/li&gt;
+&lt;li&gt;bestimmte Eigenschaften des ursprünglichen Dateiformats&lt;/li&gt;
+&lt;/ul&gt;
+Ein konkretes Beispiel könnte die Archivierung von PDF-Dokumenten darstellen, bei dem der textuelle Inhalt zwingend erhalten bleiben muss, wohingegen das Layout weniger bedeutend ist.</help>
+		<text lang="de">Was sind die erhaltenswerten Eigenschaften der Daten bei der Archivierung?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/data_collection_end">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/data_collection_end</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-dates/data_collection_end
+Expanded question and changed to text field</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_collection_end"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">If possible, please provide a date or an approximate time frame.
+
+If the data is collected or updated on an ongoing basis, please briefly describe the time frame or the update process.</help>
+		<text lang="en">When does/did the data collection or creation end?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie möglichst ein Datum oder einen ungefähren Zeitraum an.
+
+Falls die Daten fortlaufend erhoben oder aktualisiert werden, beschreiben Sie bitte kurz den Zeitraum bzw. den Aktualisierungsprozess.</help>
+		<text lang="de">Wann endet/endete die Erhebung bzw. Erstellung der Daten?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/structure_size">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/structure_size</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Structure and Size of the Dataset</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Struktur und Größe des Datensatzes</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/metadata-and-referencing/structure-granularity-and-referencing-structure/structure" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/size" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-tools/creation_methods" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-tools/usage_technology" order="3"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/size">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/size</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-volume/volume
+Rephrased help text and removed answer option</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/size/volume"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Specify the (approximate) size of the dataset, e.g.,
+&lt;ul&gt;
+&lt;li&gt;less than 1 GB&lt;/li&gt;
+&lt;li&gt;between 1 GB and 100 GB&lt;/li&gt;
+&lt;li&gt;between 100 GB and 500 GB&lt;/li&gt;
+&lt;li&gt;between 500 GB and 1 TB&lt;/li&gt;
+&lt;li&gt;more than 1 TB&lt;/li&gt;
+&lt;/ul&gt;</help>
+		<text lang="en">What is the size of the dataset?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie die (ungefähre) Größe des Datensatzes an, zB. 
+&lt;ul&gt;
+&lt;li&gt;weniger als 1 GB&lt;/li&gt;
+&lt;li&gt;zwischen 1 GB und 100 GB&lt;/li&gt;
+&lt;li&gt;zwischen 100 GB und 500 GB&lt;/li&gt;
+&lt;li&gt;zwischen 500 GB und 1 TB&lt;/li&gt;
+&lt;li&gt;mehr als 1 TB&lt;/li&gt;
+&lt;/ul&gt;</help>
+		<text lang="de">Was ist die Größe des Datensatzes?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>text</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/formats">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/formats</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Data Formats</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Dateiformate</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/rdmo/technical-classification/data-formats/format" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_yes_no" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_formats" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_process" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_original" order="5"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_yes_no">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/migration_yes_no</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_yes_no"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Format migration refers to the conversion of files to a different file format, for example, to improve long-term availability or reusability. In some cases, format migration is advisable to ensure better long-term availability. &lt;a href=&quot;https://www.lzv.nrw/dateiformate&quot;&gt;https://www.lzv.nrw/dateiformate&lt;/a&gt; provides, for example, a good overview of file formats recommended for long-term preservation (in German)</help>
+		<text lang="en">Is a file format migration planned, or has it already been carried out?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Eine Formatmigration bezeichnet die Umwandlung von Dateien in ein anderes Dateiformat, beispielsweise um die langfristige Verfügbarkeit oder Nachnutzbarkeit zu verbessern. Unter Umständen ist eine Formatmigration sinnvoll, um eine bessere Langzeitverfügbarkeit zu gewährleisten. &lt;a href=&quot;https://www.lzv.nrw/dateiformate&quot;&gt;https://www.lzv.nrw/dateiformate&lt;/a&gt; liefert z.B. eine gute Übersicht über Dateiformate, die für die LZV zu empfehlen sind</help>
+		<text lang="de">Ist eine Format-Migration der Dateien geplant oder wurde diese bereits durchgeführt?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>yesno</widget_type>
+		<value_type>boolean</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_formats">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/migration_formats</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_formats"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Please address all format migrations and describe them in as much detail as possible. If possible, also describe which data or files are affected by the migration.</help>
+		<text lang="en">To which formats is the (raw) data migrated, or which formats are used to store (partial) information?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Gehen Sie auf alle Format-Migrationen ein und beschreiben Sie diese möglichst ausführlich. Beschreiben Sie möglichst auch, welche Daten bzw. Dateien von der Migration betroffen sind.</help>
+		<text lang="de">In welche Formate werden die (Roh-)Daten migriert bzw. welche Formate werden genutzt, um (Teil-)Informationen zu speichern?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_process">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/migration_process</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_process"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Describe how the migration is performed, for example:
+&lt;ul&gt;
+&lt;li&gt;using standard software&lt;/li&gt;
+&lt;li&gt;using specialized software&lt;/li&gt;
+&lt;li&gt;using a script you developed by yourself&lt;/li&gt;
+&lt;li&gt;manually&lt;/li&gt;
+&lt;li&gt;using an automated process&lt;/li&gt;
+&lt;/ul&gt;
+
+If you have written your own scripts, please describe them here. It might also be a good idea to archive the scripts for the long term.</help>
+		<text lang="en">How does the format migration process work?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Beschreiben Sie, wie die Umwandlung erfolgt, beispielsweise:
+&lt;ul&gt;
+&lt;li&gt;mit einer Standardsoftware&lt;/li&gt;
+&lt;li&gt;mit spezieller Software&lt;/li&gt;
+&lt;li&gt;mit einem selbst entwickelten Skript&lt;/li&gt;
+&lt;li&gt;manuell&lt;/li&gt;
+&lt;li&gt;mit einem automatisierten Verfahren&lt;/li&gt;
+&lt;/ul&gt;
+
+Wenn Sie eigene Skripte geschrieben haben, beschreiben Sie diese bitte hier. Ggf. könnte es sinnvoll sein, die Skripte ebenfalls langzeit zu archivieren.</help>
+		<text lang="de">Wie läuft der Prozess der Format-Migration ab?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/migration_original">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/migration_original</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/migration_original"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">It is a good idea to archive the original files as well, especially in case of data loss during the migration.</help>
+		<text lang="en">Are the original files also archived? Please explain why.</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Insbesondere bei einem Informationsverlust im Zuge der Migration ist es sinnvoll, die Original-Dateien auch zu archivieren.</help>
+		<text lang="de">Werden die Original-Dateien auch archiviert? Geben Sie eine Begründung an.</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/migration_yes"/>
+		</conditions>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/storage_and_system">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/storage_and_system</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Sotrage, LTA-System</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Speicherung, LZV-System</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/system" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/origin_system" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_date" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/duration" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/license" order="4"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/access_authentication" order="5"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/system">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/system</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/system"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Specify the long-term availability system, if it has already been determined.</help>
+		<text lang="en">In which LZV system should the data be stored for long-term availability?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie das vorgesehene Langzeitverfügbarkeitssystem an, sofern dieses bereits festgelegt wurde.</help>
+		<text lang="de">In welchem LZV-System sollen die Daten langzeitverfügbar gespeichert werden?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/origin_system">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/origin_system</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/origin"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Name the system in which the data is stored and explain how the data can be accessed for ingestion.</help>
+		<text lang="en">Please name the system or location where the data is currently stored and from which the stored data is to be transferred to the LTA system.</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Nennen Sie das System, in dem die Daten gespeichert sind und wie auf die Daten für die Übertragung zugegriffen werden kann.</help>
+		<text lang="de">Nennen Sie das System bzw. den Speicherort, in dem die Daten aktuell gespeichert sind und aus dem die gespeicherten Daten in das LZV-System übertragen werden sollen.</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/archiving_date">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/archiving_date</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/data_archiving_date
+Rephrased question and help text</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/data_archiving_date"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Archiving refers to the transfer of data to the long-term archiving system. If possible, specify a time or a condition under which the data can be transferred.</help>
+		<text lang="en">When should the data be transferred to the long-term archive?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Die Archivierung bezieht sich auf die Überführung in das Langzeitarchivierungssystem. Wenn möglich, dann geben Sie einen Zeitpunkt oder eine Bedingung an, wann die Daten übertragen werden können.</help>
+		<text lang="de">Wann sollen die Daten in das Langzeitarchiv übertragen werden?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/duration">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/duration</uri_path>
+		<dc:comment>Question from RDMO catalogue:  https://rdmorganiser.github.io/terms/questions/rdmo/storage-and-long-term-preservation/long-term-preservation-datasets/duration
+Rephrased help text</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/duration"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">In general, data is stored indefinitely in the long-term archiving system. If there is a specific time or condition under which the data may be deleted, you can specify it here.</help>
+		<text lang="en">How long should the data be stored in the LTA system?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Für die Speicherung im Langzeitarchivierung-System ist keine Löschung vorgesehen. Falls es doch einen Zeitpunkt oder eine Bedingung geben sollte, zu dem die Daten gelöscht werden können, dann können Sie das hier angeben.</help>
+		<text lang="de">Wie lange sollen die Daten im LZV-System aufbewahrt werden?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/license">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/license</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/license"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">The license governs how your data may be reused in the future, so choosing the right license is an important step. In particular, selecting a license is important for long-term archiving if the data is not being published. If you have questions about licenses, please contact the Research Data Service.</help>
+		<text lang="en">Under what license is the data stored in the long-term archive, and who is permitted to access the data and under what terms of use?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Die Lizenz regelt die mögliche Nachnutzbarkeit Ihrer Daten, daher ist die Auswahl der Lizenz ein wichtiger Schritt. Insbesondere ist die Wahl einer Lizenz für das Langzeitarchiv wichtig, wenn die Daten nicht veröffentlicht werden. Bei Fragen zu Lizenzen kontaktieren Sie den Forschungsdatenservice.</help>
+		<text lang="de">Unter welcher Lizenz werden die Daten in dem Langzeitarchiv gespeichert bzw. wer darf auf die Daten zugreifen und unter welchen Nutzungsbedingungen?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/access_authentication">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/access_authentication</uri_path>
+		<dc:comment>Original from H2020 FAIR Data Management Plan</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/access_authentication"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en"/>
+		<text lang="en">How is the identity of persons accessing the data verified?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de"/>
+		<text lang="de">Wie wird die Identität von Personen, die auf die Daten zugreifen, verifiziert?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/publication</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Publication</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Veröffentlichung</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_yes_no" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_date" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_repository" order="3"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_license" order="5"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_yes_no">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/publication_yes_no</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/publication_yes_no"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Typically, data is published in a data repository or data center. This may be an open-access data publication or a restricted publication in which data is available only upon request.</help>
+		<text lang="en">Will this dataset be published, or has it already been published?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Die Veröffentlichung bezieht sich auf eine Publikation der Daten, i.d.R. in einem Datenrepositorium oder Datenzentrum. Dies kann eine Open Access-Datenpublikation sein oder eine eingeschränkte Publikation, bei der Daten nur auf Anfrage verfügbar sind.</help>
+		<text lang="de">Wird bzw. wurde dieser Datensatz veröffentlicht?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>yesno</widget_type>
+		<value_type>boolean</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_date">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/publication_date</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/data_publication_date
+Slightly rephrased question and added help text</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_publication_date"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">You can specify a date, an approximate time frame, and also an additional condition (e.g., “after the research results are published next year”)</help>
+		<text lang="en">When will the data be published?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Sie können ein Datum angeben, einen ungefähren Zeitraum und auch zusätzlich eine Bedingung (z.B. &quot;nach erfolgter Publikation der Forschungsergebnisse im kommenden Jahr&quot;)</help>
+		<text lang="de">Wann werden die Daten veröffentlicht?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>text</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_repository">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/publication_repository</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/repository
+Rephrased help text</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/repository"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Please specify the data repository, data center, etc.; if possible, provide the DOI or a link to the dataset or the repository.</help>
+		<text lang="en">Where is the data published?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Nennen Sie das Datenrepositorium, Datenzentrum, etc.; wenn möglich, dann geben Sie die DOI oder einen Link zu dem Datensatz oder dem Repositorium an.</help>
+		<text lang="de">Wo werden die Daten veröffentlicht?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/publication_license">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/publication_license</uri_path>
+		<dc:comment>Question from RDMO catalogue: https://rdmorganiser.github.io/terms/questions/rdmo/data-usage/data-sharing-and-re-use-publication/conditions
+Added condition and rephrased question slightly</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/conditions"/>
+		<is_collection>True</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">The options refer to the licenses of the &lt;a href=&quot;https://creativecommons.org/licenses/?lang=en&quot; target=&quot;_blank&quot;&gt;Creative Commons family&lt;/a&gt;.</help>
+		<text lang="en">Under which terms of use or license will the dataset be published or shared?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Die Auswahlmöglichkeiten orientieren sich an Lizenzen der &lt;a href=&quot;https://creativecommons.org/licenses/?lang=de&quot; target=&quot;_blank&quot;&gt;Creative-Commons-Familie&lt;/a&gt;.</help>
+		<text lang="de">Unter welchen Nutzungsbedingungen oder welcher Lizenz sollen die Daten veröffentlicht bzw. geteilt werden?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>checkbox</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets>
+			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/dataset_license_types"/>
+		</optionsets>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/publication_yes"/>
+		</conditions>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/metadata_documentation">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/metadata_documentation</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Metadata and Documentation</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Metadaten und Dokumentation</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/understanding" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/documentation_reuse" order="2"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/understanding">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/understanding</uri_path>
+		<dc:comment>Question from RDMO catalogue:  https://rdmorganiser.github.io/terms/questions/rdmo/metadata-and-referencing/metadata-dataset/scope
+Removed answer options, don't match LTA</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/scope"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en"/>
+		<text lang="en">What information is needed in order to understand the data (i.e., to comprehend how it was collected or generated, how it was analyzed, and how the results were derived from it) and to be able to reuse it?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de"/>
+		<text lang="de">Welche Informationen sind für Außenstehende notwendig, um die Daten zu verstehen (d.h. ihre Erhebung bzw. Entstehung, Analyse sowie die auf ihrer Basis gewonnenen Forschungsergebnisse nachvollziehen) und nachnutzen zu können?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/documentation_reuse">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/documentation_reuse</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/documentation_reuse"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Describe what documentation is included with the dataset or should be created.
+Possible solutions are, for example:
+&lt;ul&gt;
+&lt;li&gt;README file&lt;/li&gt;
+&lt;li&gt;Codebook&lt;/li&gt;
+&lt;li&gt;Variable description&lt;/li&gt;
+&lt;li&gt;Data description&lt;/li&gt;
+&lt;li&gt;Method description&lt;/li&gt;
+&lt;li&gt;Technical documentation&lt;/li&gt;
+&lt;li&gt;Logs&lt;/li&gt;
+&lt;li&gt;Scripts with comments&lt;/li&gt;
+&lt;li&gt;Publications&lt;/li&gt;
+&lt;li&gt;Other documents&lt;/li&gt;
+&lt;/ul&gt;
+Documentation in the form of a text file, such as README.txt or README.md, is particularly helpful for providing a basic description of the dataset.</help>
+		<text lang="en">How is the dataset documented to ensure its reusability?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Beschreiben Sie, welche Dokumentation zum Datensatz gehört oder erstellt werden soll.
+Mögliche Formen sind beispielsweise:
+&lt;ul&gt;
+&lt;li&gt;README-Datei&lt;/li&gt;
+&lt;li&gt;Codebook&lt;/li&gt;
+&lt;li&gt;Variablenbeschreibung&lt;/li&gt;
+&lt;li&gt;Datenbeschreibung&lt;/li&gt;
+&lt;li&gt;Methodenbeschreibung&lt;/li&gt;
+&lt;li&gt;technische Dokumentation&lt;/li&gt;
+&lt;li&gt;Protokolle&lt;/li&gt;
+&lt;li&gt;Skripte mit Kommentaren&lt;/li&gt;
+&lt;li&gt;Publikationen&lt;/li&gt;
+&lt;li&gt;weitere Dokumente&lt;/li&gt;
+&lt;/ul&gt;
+Eine Dokumentation in Form einer Textdatei, beispielsweise README.txt oder README.md, ist insbesondere für die grundlegende Beschreibung des Datensatzes hilfreich.</help>
+		<text lang="de">Wie wird der Datensatz dokumentiert um eine Nachnutzbarkeit zu ermöglichen?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions/>
+	</question>
+	<page dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/personal_data</uri_path>
+		<dc:comment/>
+		<attribute/>
+		<is_collection>False</is_collection>
+		<title lang="en">Personal Data</title>
+		<short_title lang="en"/>
+		<help lang="en"/>
+		<verbose_name lang="en"/>
+		<title lang="de">Personenbezogene Daten</title>
+		<short_title lang="de"/>
+		<help lang="de"/>
+		<verbose_name lang="de"/>
+		<questionsets/>
+		<questions>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_yes_no" order="0"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_parts" order="1"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/legal_basis" order="2"/>
+			<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/consent_form_archiving" order="3"/>
+		</questions>
+		<conditions/>
+	</page>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_yes_no">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/personal_data_yes_no</uri_path>
+		<dc:comment>Question from RDMO catalogue:  https://rdmorganiser.github.io/terms/questions/rdmo/legal-and-ethics/sensitive-data-personal_data_yesno/yesno
+Rephrased help text and changed answer options</dc:comment>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sensitive_data/personal_data_yesno/yesno"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">The handling and processing of personal data are governed by law. Uniform application across the EU is governed by the &lt;a href=&quot;https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679&quot; target=&quot;_blank&quot;&gt;EU General Data Protection Regulation (GDPR)&lt;/a&gt;. It allows for flexibility in regulation at the national level. In Germany, this is governed by the &lt;a href=&quot;http://www.gesetze-im-internet.de/bdsg_2018/&quot; target=&quot;_blank&quot;&gt;Federal Data Protection Act (BDSG)&lt;/a&gt;. For universities, the individual data protection laws of the federal states largely apply, e.g., the &lt;a href=&quot;https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275&quot; target=&quot;_blank&quot;&gt;Data Protection Act of NorthRhine-Westphalia (DSG NRW)&lt;/a&gt;. The European GDPR defines personal data as any information relating to an identified or identifiable natural person (Art. 4 GDPR, para. 1). &lt;b&gt;A person is considered &lt;/b&gt;identified if it is clearly recognizable to whom the data belongs. &lt;b&gt;A person is considered &lt;/b&gt;identifiable if they can be identified by means of additional information.</help>
+		<text lang="en">Does this data set contain personal information?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Der Umgang und die Verarbeitung personenbezogener Daten ist gesetzlich geregelt. Die EU-weit einheitliche Anwendung erfolgt nach der &lt;a href=&quot;https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32016R0679&quot; target=&quot;_blank&quot;&gt;EU-Datenschutz-Grundverordnung (DSGVO)&lt;/a&gt;. Sie gestattet Regelungsspielräume auf nationaler Ebene. In Deutschland regelt dies das &lt;a href=&quot;http://www.gesetze-im-internet.de/bdsg_2018/&quot; target=&quot;_blank&quot;&gt;Bundesdatenschutzgesetz (BDSG)&lt;/a&gt;. Für Hochschulen gelten zum großen Teil die individuellen Datenschutzgesetze der Länder, z. B. das &lt;a href=&quot;https://recht.nrw.de/lmi/owa/br_text_anzeigen?v_id=3520071121100436275&quot; target=&quot;_blank&quot;&gt;Datenschutzgesetz Nordrhein-Westfalen (DSG NRW)&lt;/a&gt;. Die europäische DSGVO definiert personenbezogene Daten als alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen (Art. 4 DSGVO, Abs. 1). &lt;b&gt;Identifiziert &lt;/b&gt;ist eine Person, wenn eindeutig erkennbar ist, zu welcher Person die Daten gehören. &lt;b&gt;Identifizierbar&lt;/b&gt; wird eine Person, wenn sie mittels Zusatzinformationen identifiziert werden kann.</help>
+		<text lang="de">Enthält dieser Datensatz personenbezogene Daten?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>radio</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets>
+			<optionset dc:uri="https://rdmorganiser.github.io/terms/options/lta/sensitive_data"/>
+		</optionsets>
+		<conditions/>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/personal_data_parts">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/personal_data_parts</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/personal_data_parts"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">If possible, specify which files or components contain personal data.
+Examples:
+&lt;ul&gt;
+&lt;li&gt;the entire dataset&lt;/li&gt;
+&lt;li&gt;only the raw data&lt;/li&gt;
+&lt;li&gt;specific variables&lt;/li&gt;
+&lt;li&gt;audio or video data&lt;/li&gt;
+&lt;li&gt;accompanying documents&lt;/li&gt;
+&lt;li&gt;mapping tables&lt;/li&gt;
+&lt;/ul&gt;</help>
+		<text lang="en">Which parts of the dataset contain personal data?</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie möglichst an, welche Dateien oder Bestandteile betroffen sind.
+Beispiele:
+&lt;ul&gt;
+&lt;li&gt;der gesamte Datensatz&lt;/li&gt;
+&lt;li&gt;nur die Rohdaten&lt;/li&gt;
+&lt;li&gt;bestimmte Variablen&lt;/li&gt;
+&lt;li&gt;Audio- oder Videodaten&lt;/li&gt;
+&lt;li&gt;Begleitdokumente&lt;/li&gt;
+&lt;li&gt;Zuordnungstabellen&lt;/li&gt;
+&lt;/ul&gt;</help>
+		<text lang="de">Welche Teile des Datensatzes enthalten personenbezogene Daten?</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/legal_basis">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/legal_basis</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/legal_basis"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">As a general rule, personal data must be deleted once the research objective has been achieved.
+
+Describe the basis on which the long-term storage or archiving of personal data is permitted.
+Examples may include:
+&lt;ul&gt;
+&lt;li&gt;Consent&lt;/li&gt;
+&lt;li&gt;Legal basis&lt;/li&gt;
+&lt;li&gt;Other legal basis&lt;/li&gt;
+&lt;/ul&gt;
+If the legal basis is not clearly known, please indicate this and have it reviewed before archiving.
+
+Check in advance whether long-term archiving—and, if applicable, subsequent use—is covered by the legal basis.</help>
+		<text lang="en">Please explain the legal basis on which personal data may be archived for the long term.</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">In der Regel müssen personenbezogene Daten nach Erreichen des Forschungsziels gelöscht werden. 
+
+Beschreiben Sie die Grundlage, auf der die langfristige Speicherung bzw. Archivierung der personenbezogenen Daten zulässig ist.
+Beispiele können sein:
+&lt;ul&gt;
+&lt;li&gt;Einwilligung der betroffenen Personen&lt;/li&gt;
+&lt;li&gt;gesetzliche Grundlage&lt;/li&gt;
+&lt;li&gt;andere rechtliche Grundlage&lt;/li&gt;
+&lt;/ul&gt;
+Falls die Rechtsgrundlage nicht eindeutig bekannt ist, geben Sie dies bitte an und lassen Sie sie vor der Archivierung prüfen.
+
+Prüfen Sie vorab, ob die langfristige Archivierung - und gegebenenfalls Nachnutzung - von der rechtlichen Grundlage abgedeckt ist.</help>
+		<text lang="de">Erläutern Sie, auf welcher rechtlichen Grundlage die personenbezogenen Daten langzeitarchiviert werden dürfen.</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
+		</conditions>
+	</question>
+	<question dc:uri="https://rdmorganiser.github.io/terms/questions/lta/consent_form_archiving">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<uri_path>lta/consent_form_archiving</uri_path>
+		<dc:comment/>
+		<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/lta/consent_archiving"/>
+		<is_collection>False</is_collection>
+		<is_optional>False</is_optional>
+		<help lang="en">Indicate where the relevant documentation is stored and how it can be accessed if necessary.
+
+The original informed consent forms do not necessarily have to be stored in the LTA system along with the research data. However, to ensure long-term traceability, it may be important to document where they are stored.</help>
+		<text lang="en">Indicate whether the consent forms or other documentation proving the admissibility of the archiving are also stored in the LTA-system.</text>
+		<default_text lang="en"/>
+		<verbose_name lang="en"/>
+		<help lang="de">Geben Sie an, wo die entsprechenden Nachweise aufbewahrt werden und wie bei Bedarf auf sie zugegriffen werden kann.
+
+Die Original-Einwilligungserklärungen müssen nicht zwingend zusammen mit den Forschungsdaten im LZV-System gespeichert werden. Für die langfristige Nachvollziehbarkeit kann es jedoch wichtig sein, zu dokumentieren, wo sie aufbewahrt werden.</help>
+		<text lang="de">Geben Sie an, ob die Einwilligungserklärungen bzw. andere Nachweise zur Zulässigkeit der Archivierung auch aufbewahrt werden.</text>
+		<default_text lang="de"/>
+		<verbose_name lang="de"/>
+		<default_option/>
+		<default_external_id/>
+		<widget_type>textarea</widget_type>
+		<value_type>text</value_type>
+		<maximum/>
+		<minimum/>
+		<step/>
+		<unit/>
+		<width/>
+		<optionsets/>
+		<conditions>
+			<condition dc:uri="https://rdmorganiser.github.io/terms/conditions/lta/personal_data_yes"/>
+		</conditions>
+	</question>
+</rdmo>
