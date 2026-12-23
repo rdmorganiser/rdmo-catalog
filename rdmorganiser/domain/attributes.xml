@@ -81,14 +81,14 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>email</key>
 		<path>project/contributor/email</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/mbox.</dc:comment>
+		<dc:comment>Email address of the contributing person. Equivalent to rda:dmp/contributor/mbox.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/contributor/name</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/name.</dc:comment>
+		<dc:comment>Name of a person(!) who can be mentioned as a contributor to the project. Equivalent to rda:dmp/contributor/name.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization">
@@ -130,63 +130,63 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>role</key>
 		<path>project/contributor/role</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/role.</dc:comment>
+		<dc:comment>Role of the contributor. Equivalent to rda:dmp/contributor/role.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/contributor/identifier</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/contributor_id.</dc:comment>
+		<dc:comment>Page or question set, if “is collection” is activated. (Optional: conditional question if an ID can be provided.) Equivalent to rda:dmp/contributor/contributor_id.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/identifier/value">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>value</key>
 		<path>project/contributor/identifier/value</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/contributor_id/identifier.</dc:comment>
+		<dc:comment>The value of the identifier. Note: Always use this attribute in combination with https://rdmorganiser.github.io/terms/domain/project/contributor/identifier/type. If you just provide one field with one possible type, use project/contributor/identifier/{name-of-the-identifier} instead. Equivalent to rda:dmp/contributor/contributor_id/identifier.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/identifier/type">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>type</key>
 		<path>project/contributor/identifier/type</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/contributor_id/type.</dc:comment>
+		<dc:comment>The type of the identifier. Equivalent to rda:dmp/contributor/contributor_id/type.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>organization</key>
 		<path>project/contributor/organization</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/affiliation.</dc:comment>
+		<dc:comment>Page or question set, if “is collection” is activated. (Optional: conditional question if there is an organization that can be mentioned.) Equivalent to rda:dmp/contributor/affiliation.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/name">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>name</key>
 		<path>project/contributor/organization/name</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/affiliation/name.</dc:comment>
+		<dc:comment>The contributor's organization name. Equivalent to rda:dmp/contributor/affiliation/name.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>identifier</key>
 		<path>project/contributor/organization/identifier</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/affiliation/affiliation_id.</dc:comment>
+		<dc:comment>Page or question set, if “is collection” is activated. (Optional: conditional question if the ID of the organization can be mentioned.) Equivalent to rda:dmp/contributor/affiliation/affiliation_id.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier/value">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>value</key>
 		<path>project/contributor/organization/identifier/value</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/affiliation/affiliation_id/identifier.</dc:comment>
+		<dc:comment>The identifier value for the contributor's organization. Note: Always use in combination with https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier/type. If you just provide one field with one possible type, use project/contributor/organization/identifier/{name-of-the-identifier} instead. Equivalent to rda:dmp/contributor/affiliation/affiliation_id/identifier.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier/type">
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>type</key>
 		<path>project/contributor/organization/identifier/type</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contributor/affiliation/affiliation_id/type.</dc:comment>
+		<dc:comment>The type of the contributor's organizational identifier. Equivalent to rda:dmp/contributor/affiliation/affiliation_id/type.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/identifier"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/contributor/organization/address">
@@ -627,7 +627,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>mbox</key>
 		<path>project/data_management/mbox</path>
-		<dc:comment>Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/contact/mbox and dataplan:$_EMAIL.</dc:comment>
+		<dc:comment>Email address of the data management contact. Equivalent to rda:dmp/contact/mbox and dataplan:$_EMAIL.</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/data_management"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/data_management/name">
@@ -837,7 +837,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>frequency</key>
 		<path>project/dataset/data_security/backups/frequency</path>
-		<dc:comment>Frequency of data backups (daily, monthly, ...). Introduced to enable interoperability with different maDMP approaches. Equivalent to rda:dmp/dataset/distribution/host/backup_frequency</dc:comment>
+		<dc:comment>Frequency of data backups (daily, monthly, ...). Equivalent to rda:dmp/dataset/distribution/host/backup_frequency</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_security/backups"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_security/backup_responsible">
@@ -858,7 +858,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>backups</key>
 		<path>project/dataset/data_security/backups</path>
-		<dc:comment/>
+		<dc:comment>Information on backup procedures (frequency, method,...). Equivalent to rda:dmp/dataset/distribution/host/backup_type</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_security"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/data_security/risks">
@@ -894,6 +894,27 @@
 		<key>description</key>
 		<path>project/dataset/datacomponent/description</path>
 		<dc:comment>Description of components of the dataset. Equivalent to rda:dmp/dataset/distribution/description</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent/publication_date">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>publication_date</key>
+		<path>project/dataset/datacomponent/publication_date</path>
+		<dc:comment>Publication date of the components of the dataset. Equivalent to rda:dmp/dataset/distribution/issued</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent/publication_title">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>publication_title</key>
+		<path>project/dataset/datacomponent/publication_title</path>
+		<dc:comment>The title of the component's publication. Equivalent to rda:dmp/dataset/distribution/title</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent/url">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>url</key>
+		<path>project/dataset/datacomponent/url</path>
+		<dc:comment>URL of the components of the dataset. Equivalent to rda:dmp/dataset/distribution/download_url</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/datacomponent"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/description">
@@ -1055,6 +1076,34 @@
 		<key>harvesting</key>
 		<path>project/dataset/metadata/harvesting</path>
 		<dc:comment>Added for the question &quot;Will metadata be offered in such a way that it can be harvested and indexed?&quot;, required in the Horizon Europe Data Management Plan Template, 05.05.2021, https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/report/data-management-plan-template_he_en.docx</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>identifier</key>
+		<path>project/dataset/metadata/identifier</path>
+		<dc:comment>Page or question set, if “is collection” is activated. (Optional: conditional question if the ID of the metadata standard can be mentioned.) Equivalent to rda:dmp/dataset/metadata/metadata_standard_id</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier/type">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>type</key>
+		<path>project/dataset/metadata/identifier/type</path>
+		<dc:comment>The type of the identifier. Equivalent to rda:dmp/dataset/metadata/metadata_standard_id/type</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier/value">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>value</key>
+		<path>project/dataset/metadata/identifier/value</path>
+		<dc:comment>The identifier value for the metadata standard. Note: Always use in combination with https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier/type. If you just provide one field with one possible type, use project/dataset/metadata/identifier/{name-of-the-identifier} instead. Equivalent to rda:dmp/dataset/metadata/metadata_standard_id/identifier</dc:comment>
+		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/identifier"/>
+	</attribute>
+	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/language">
+		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
+		<key>language</key>
+		<path>project/dataset/metadata/language</path>
+		<dc:comment>Language of a metadata expressed using ISO 639-3. Equivalent to rda:dmp/dataset/metadata/language</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/metadata/license_for_metadata">
@@ -1236,7 +1285,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>certification</key>
 		<path>project/dataset/preservation/certification</path>
-		<dc:comment/>
+		<dc:comment>Description of the existence of a certification for the used data repository. Allowed Values: din31644, dini-zertifikat, dsa, iso16363, iso16919, trac, wds, coretrustseal. Equivalent to rda:dmp/dataset/distribution/host/certified_with</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/data_archiving_date">
@@ -1271,7 +1320,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>start_date</key>
 		<path>project/dataset/preservation/embargo_period/start_date</path>
-		<dc:comment>Added for the question &quot;Wann beginnt das Embargo?&quot; in DMP4NFDI</dc:comment>
+		<dc:comment>Boolean question on the application of an embargo period for the publication of data set(s). Equivalent to rda:dmp/dataset/distribution/license/start_date</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/embargo_period"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/preservation/purpose">
@@ -1509,7 +1558,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>conditions</key>
 		<path>project/dataset/sharing/conditions</path>
-		<dc:comment/>
+		<dc:comment>Planned or applied terms of use or license used for the publication of the data set. Equivalent to rda:dmp/dataset/distribution/license/license_ref<dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/explanation">
@@ -1537,7 +1586,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>restrictions_explanation</key>
 		<path>project/dataset/sharing/restrictions_explanation</path>
-		<dc:comment/>
+		<dc:comment>Description of existing restricitions for sharing of the data set. Equivalent to rda:dmp/dataset/distribution/host/availability</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/sharing_license">
@@ -1558,7 +1607,7 @@
 		<uri_prefix>https://rdmorganiser.github.io/terms</uri_prefix>
 		<key>yesno</key>
 		<path>project/dataset/sharing/yesno</path>
-		<dc:comment>A question, if the dataset will be published or shared. Equivalent to rda:dmp/dataset/distribution/data_access </dc:comment>
+		<dc:comment>A question, if the dataset will be published or shared. Equivalent to rda:dmp/dataset/distribution/data_access</dc:comment>
 		<parent dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing"/>
 	</attribute>
 	<attribute dc:uri="https://rdmorganiser.github.io/terms/domain/project/dataset/sharing/why_no">
